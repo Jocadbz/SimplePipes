@@ -7,12 +7,16 @@ package alexiil.mc.mod.pipes.items;
 
 import javax.annotation.Nullable;
 
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
 import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemUsageContext;
 
+@Environment(EnvType.CLIENT)
 public abstract class GhostPlacement {
 
     /** Called before {@link #render(MatrixStack, VertexConsumerProvider, PlayerEntity, float)} to return either:

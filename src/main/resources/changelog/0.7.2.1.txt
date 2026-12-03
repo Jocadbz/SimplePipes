@@ -1,0 +1,11 @@
+Changes:
+
+* Fixed the mod crashing dedicated servers with
+  "NoClassDefFoundError: net/minecraft/class_4002" (SpriteProvider) during startup.
+    * Updated the bundled LibMultiPart from 0.7.2 to 0.7.3-pre.4, which marks the
+      client-only particle/sprite methods on AbstractPart as client-side-only
+      (LibMultiPart #47).
+    * Marked this mod's own client-only code (ghost placement rendering, sprite/render
+      utilities and tooltip methods) as client-side-only, so Fabric Loader strips them
+      on dedicated servers.
+* Updated the build to Fabric API 0.77.0+1.18.2.

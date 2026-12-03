@@ -9,6 +9,9 @@ import java.util.Random;
 
 import javax.annotation.Nullable;
 
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.VertexConsumer;
 import net.minecraft.client.render.VertexConsumerProvider;
@@ -26,6 +29,7 @@ import alexiil.mc.lib.multipart.impl.LibMultiPart;
 import alexiil.mc.lib.multipart.impl.client.model.SinglePartBakedModel;
 import alexiil.mc.mod.pipes.client.render.ItemPlacemenentGhostRenderer;
 
+@Environment(EnvType.CLIENT)
 public abstract class GhostPlacementPart extends GhostPlacement {
 
     protected BlockPos pos;

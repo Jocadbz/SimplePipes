@@ -2,6 +2,8 @@ package alexiil.mc.mod.pipes.items;
 
 import java.util.List;
 
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
 import net.fabricmc.loader.api.FabricLoader;
 
 import net.minecraft.block.Block;
@@ -55,6 +57,7 @@ public class BlockItemPipe extends BlockItem {
     }
 
     @Override
+    @Environment(EnvType.CLIENT)
     public void appendTooltip(ItemStack stack, World world, List<Text> tooltip, TooltipContext context) {
         super.appendTooltip(stack, world, tooltip, context);
         if (FabricLoader.getInstance().isModLoaded("pipe_vacuum_pump")) {

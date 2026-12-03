@@ -5,6 +5,9 @@
  */
 package alexiil.mc.mod.pipes.items;
 
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemUsageContext;
 import net.minecraft.util.ActionResult;
@@ -63,6 +66,7 @@ public class ItemSimplePart extends Item implements IItemPlacmentGhost {
     }
 
     @Override
+    @Environment(EnvType.CLIENT)
     public GhostPlacement createGhostPlacement(ItemUsageContext ctx) {
         return new GhostPlacementPart() {
             @Override

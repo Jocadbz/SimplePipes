@@ -252,6 +252,7 @@ public class ItemFacade extends Item implements IItemPlacmentGhost {
     }
 
     @Override
+    @Environment(EnvType.CLIENT)
     public GhostPlacement createGhostPlacement(ItemUsageContext ctx) {
         return new FacadePlacement();
     }

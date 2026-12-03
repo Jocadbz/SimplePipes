@@ -5,6 +5,8 @@ import alexiil.mc.mod.pipes.util.RenderUtil.TessellatorQueue;
 import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
 
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.render.ColorProviderRegistry;
 
 import net.minecraft.block.Block;
@@ -14,6 +16,7 @@ import net.minecraft.client.color.item.ItemColorProvider;
 import net.minecraft.client.render.Tessellator;
 import net.minecraft.item.Item;
 
+@Environment(EnvType.CLIENT)
 public final class RenderUtil {
     private RenderUtil() {}
 

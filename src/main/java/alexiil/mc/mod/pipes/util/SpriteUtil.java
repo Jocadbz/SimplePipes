@@ -1,5 +1,8 @@
 package alexiil.mc.mod.pipes.util;
 
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.texture.Sprite;
 import net.minecraft.client.texture.SpriteAtlasTexture;
@@ -8,6 +11,7 @@ import net.minecraft.util.math.MathHelper;
 
 import alexiil.mc.mod.pipes.client.model.ModelUtil;
 
+@Environment(EnvType.CLIENT)
 public final class SpriteUtil {
     private SpriteUtil() {}
 
